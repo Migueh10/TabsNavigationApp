@@ -6,7 +6,9 @@ import { Text, View } from '@/components/Themed';
 export default function TabOneScreen() {
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Tab One</Text>
+      <Text style={styles.title}>Inicio - YAMIL GAZAL HARIKA VERA</Text>
+      <View style={styles.separator} lightColor="#eee" darkColor="rgba(255,255,255,0.1)" />
+      <Text style={styles.text}>Esta es mi pantalla de inicio</Text>
       <View style={styles.separator} lightColor="#eee" darkColor="rgba(255,255,255,0.1)" />
       <EditScreenInfo path="app/(tabs)/index.tsx" />
     </View>
@@ -28,4 +30,8 @@ const styles = StyleSheet.create({
     height: 1,
     width: '80%',
   },
+  text: {
+    fontSize: 18,
+    color: 'gray',
+  }
 });
