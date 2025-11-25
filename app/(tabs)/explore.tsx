@@ -22,13 +22,7 @@ export default function TabTwoScreen() {
         />
       }>
       <ThemedView style={styles.titleContainer}>
-        <ThemedText
-          type="title"
-          style={{
-            fontFamily: Fonts.rounded,
-          }}>
-          Explorar - YAMIL GAZAL HARIKA VERA
-        </ThemedText>
+        <ThemedText type="title" style={{ fontFamily: Fonts.rounded,}}>Explorar - Miguel Maria Eichembrenner Aguayo</ThemedText>
       </ThemedView>
       <ThemedText>Aquí puedo explorar contenido</ThemedText>
       <ThemedText>This app includes example code to help you get started.</ThemedText>
